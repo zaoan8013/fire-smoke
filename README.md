@@ -5,8 +5,6 @@ Repository for **GSC‑A4D** in the manuscript *Multiscale feature enhancement f
 ## Contents
 
 - `configs/GSC‑A4D.yaml`: proposed model configuration
-- `requirements.txt`: dependencies
-- `splits/`: dataset split lists (if provided)
 
 ## Environment
 
