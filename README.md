@@ -13,9 +13,7 @@ Repository for **GSC‑A4D** in the manuscript *Multiscale feature enhancement f
 - ultralytics 8.4.2
 - CUDA 13.0
 
-```
-pip install -r requirements.txt
-```
+
 
 ## Reproduction
 
